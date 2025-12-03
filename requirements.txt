@@ -1,1 +1,8 @@
-Commande ECHO activ‚e.
+fastapi
+uvicorn[standard]
+pydantic
+langchain-ollama
+langchain-chroma
+chromadb
+requests
+python-dotenv
